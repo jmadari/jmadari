@@ -7,9 +7,7 @@
 
 ## 💼 Professional Summary
 
--Software Engineer with 3+ years of experience building **scalable**, **cloud-native solutions** and **distributed systems**
--Strong foundation in **data structures**, **OOP** and **kernel concepts**, with expertise in** C++,** **Java**, **Rust**, **Python**, **React**, **Git** and **Linux**
--Proficient in **AWS**, **Azure**, **APIs** and **system design**, leveraging AI tools to enhance **reliability**, scalability and **performance**
+-Software Engineer with 3+ years of experience building **scalable**, **cloud-native solutions** and **distributed systems**. Strong foundation in **data structures**, **OOP** and **kernel concepts**, with expertise in** C++,** **Java**, **Rust**, **Python**, **React**, **Git** and **Linux**. Proficient in **AWS**, **Azure**, **APIs** and **system design**, leveraging AI tools to enhance **reliability**, scalability and **performance**
 
 ---
 ## 💡About me
