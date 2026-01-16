@@ -7,7 +7,7 @@
 
 ## 💼 Professional Summary
 
--Software Engineer with 3+ years of experience building **scalable**, **cloud-native solutions** and **distributed systems**. Strong foundation in **data structures**, **OOP** and **kernel concepts**, with expertise in** C++,** **Java**, **Rust**, **Python**, **React**, **Git** and **Linux**. Proficient in **AWS**, **Azure**, **APIs** and **system design**, leveraging AI tools to enhance **reliability**, scalability and **performance**
+Software Engineer with 3+ years of experience building **scalable**, **cloud-native solutions** and **distributed systems**. Strong foundation in **data structures**, **OOP** and **kernel concepts**, with expertise in** C++,** **Java**, **Rust**, **Python**, **React**, **Git** and **Linux**. Proficient in **AWS**, **Azure**, **APIs** and **system design**, leveraging AI tools to enhance **reliability**, scalability and **performance**
 
 ---
 ## 💡About me
@@ -33,7 +33,7 @@
 
 ## 🚀 Featured Projects
 
-### 🔁 [Barter Exchange Platform]([https://github.com/jmadari/Barter-Exchange-Platform](https://www.thebartershop.app/))
+### 🔁 [Barter Exchange Platform](https://www.thebartershop.app/)
 Web-based bartering system with scalable backend and AI-based trade matching
 
 **Tech Stack:** `Node.js` `React` `AWS` `Kubernetes` `GitOps` `OpenShift` `Prometheus` `Grafana`  
@@ -45,7 +45,7 @@ Web-based bartering system with scalable backend and AI-based trade matching
 
 ---
 
-### 👨‍🎓 [Online Preference Reporting and Aggregation](https://github.com/mertcanvural/opra/blob/dev_test/README.md))
+### 👨‍🎓 [Online Preference Reporting and Aggregation] (https://github.com/mertcanvural/opra/blob/dev_test/README.md)
 Online Voting & Presentation Scheduling Platform
 
 **Tech Stack:** `Python` `Django` `PostgreSQL` `HTML` `CSS` `JavaScript` `MVT Architecture` `REST APIs` `CRUD Operations` 
